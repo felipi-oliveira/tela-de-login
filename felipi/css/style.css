@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-width: 100vh;
+    display: flex;
+    font-family: Arial;
+}
+
+.esquerda {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(29, 238, 29);
+    color: white;
+    height: 100vh;
+}
+
+.imagem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 35px;
+
+}
+img {
+    max-width: 60%;
+    height: auto;
+}
+
+.esquerda-h2 {
+    font-size: 0.9em;
+    margin-top: 0.4rem;
+    padding: 0.8rem;
+    margin-bottom: 50px;
+}
+
+.esquerda-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.esquerda-texto h3 {
+    font-size: 1.3em;
+    margin-bottom: 0.5rem;
+}
+.esquerda-texto p {
+    font-size: 0.9em;
+    margin-bottom: 25px;
+}
+.esquerda-texto button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: darkblue;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 25rem;
+    cursor: pointer;
+}
+
+
+
+
+.direita {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.direita h1 {
+    font-size: 22px;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 35px;
+}
+.direita form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.direita form input {
+    width: 125%;
+    padding: 0.6rem;
+    margin-bottom: 0.6rem;
+    border: 1px solid #000000;
+    border-radius: 4px;
+}
+.input-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    border-radius: 10px;;
+}
+.esqueceusenha {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+}
+.input-group a {
+    text-decoration: none;
+    color: black;
+    font-size: 0.9em;
+}
+
+.login-pai {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+.login {
+    padding: 0.5rem 1rem;
+    background-color: darkblue;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 25rem;
+    cursor: pointer;
+    border: 1px solid black;
+    width: 125%;
+}
+.faca-login p {
+    font-size: 0.9em;
+    margin-top: 1rem;
+}
+.faca-login-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+.faca-login-buttons button {
+    padding: 0.5rem 1rem;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 25rem;
+    cursor: pointer;
+    border: 1px solid black;
+}
+.texto001 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+.texto001 p {
+    font-size: 0.9em;
+    color: black;
+}
+.texto001 a {
+    text-decoration: none;
+    color: green;
+    font-size: 0.9em;
+}
+
+
+/* Estilos para telas menores que 768px */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        min-width: auto;
+    }
+    .esquerda,
+    .direita {
+        width: 100%;
+        height: auto;
+        padding: 2rem 1.5rem;
+    }
+    .esquerda {
+        min-height: auto;
+    }
+    .imagem {
+        margin-bottom: 1.5rem;
+    }
+    .imagem img {
+        max-width: 80%;
+    }
+    .esquerda-h2,
+    .direita h1 {
+        text-align: center;
+    }
+    .esquerda-texto h3 {
+        font-size: 1.6rem;
+    }
+    .direita form {
+        align-items: stretch;
+    }
+    .direita form input,
+    .login,
+    .faca-login-buttons button {
+        width: 100%;
+        max-width: 420px;
+    }
+    .input-group {
+        width: 100%;
+    }
+    .esqueceusenha {
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+    .faca-login-buttons {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    .texto001 {
+        text-align: center;
+    }
+}   
